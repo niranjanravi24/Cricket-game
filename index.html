@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chase run</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+    <div class="full-container">
+        <!-- header -->
+        <header id = "nav-bar">
+            <div class="nav-item">
+                <img src="assets/logo.png"height="50px"/>
+                <h1>RunChase</h1>
+            </div>
+            <p>A target  chasing Cricket game</p>
+            
+        </header>
+
+        <!-- Match setup -->
+        <main id = "setup-container"class="">
+            <div class="setup">
+                <div class="setup-head">
+                    <h2>Match Setup</h2>
+                    <p>Configure your chase scenario</p>
+                </div>
+
+                <form id="scenario">
+                    <div class="form-item">
+                        <label for="your-team">Your team</label>
+                        <input type="text" id="your-team" required maxlength="40" placeholder="Eg : India"/>
+                    </div>
+
+                    <div class="form-item">
+                        <label for="opponent-team">Opponent team</label>
+                        <input type="text" id="opponent-team" required maxlength="40" placeholder="Eg : Australia">
+                    </div>
+
+                    <div class="form-item">
+                        <label for="overs">Overs</label>
+                        <select id="overs" required>
+                            <option value=""disabled>Select overs</option>
+                            <option value="1">1</option>
+                            <option value="5">5</option>
+                            <option value="10">10</option>
+                            <option value="20">20</option>
+                        </select>
+                    </div>
+
+
+                    <div class="button-wrap">
+                        <button type="button" class="start-btn btn">Start match</button>
+                    </div>
+                </form>
+            </div>
+        </main>
+
+        <!-- Game page -->
+         <section id="game-container"class="hidden">
+            <!-- RESULT OVERLAY -->
+            <div id="result-container" class="defeat overlay hidden">
+                <div class="result-card">
+                    <h2 class="result-heading">DEFEAT</h2>
+
+                    <p class="result-text">
+                    <span class="result-team result-item">MI</span>
+                    <span class="result-outcome result-item">lost</span>
+                    <span class="result-outcome result-item">by</span> 
+                    <span class="result-margin result-item">73</span>
+                    <span class="result-status result-item">runs</span>  
+                    </p>
+
+
+                    <button type="button" class="next-match-btn btn">
+                    Next Match
+                    </button>
+                </div>
+            </div>
+            
+            <div class="teams">
+                <span class="user-team team-item">Your team</span>
+                <span class="vs team-item">vs</span>
+                <span class="against-team team-item">Opponent team</span>
+            </div>
+            <div class="team-score">
+                <span class="abbr score-item">Your team</span>
+                <span class="runs score-item">0</span>
+                <span class="bar score-item">/</span>
+                <span class="wickets score-item">0</span>
+            </div>
+
+            <div class="row">
+                <div class="row-item over">
+                    <h3>Overs</h3>
+                    <span class="current-over">0.0</span>
+                    <span class="bar">/</span>
+                    <span class="total-over">5</span>
+                </div>
+
+                <div class="row-item target">
+                    <h3>Target</h3>
+                    <span class="target-run">100</span>
+                </div>
+            </div>
+
+            <div class="required">
+                <div class="last-ball">
+                    <span class="label">Last Ball:</span>
+                    <span class="ball-result">-</span>
+                </div>
+                <span class="abbr">Your team</span>
+                <span class="content">need</span>
+                <span class="required-runs">50</span>
+                <span class="content">runs in </span>
+                <span class="balls-left">25</span>
+                <span class="content">balls</span>
+            </div>
+
+            <div class="button-wrap">
+                <button type="button"class="play-btn btn">Bat</button>
+            </div>
+            
+         </section>
+    </div>
+
+    <!-- result page -->
+     
+
+    <footer class="footer">
+        <p>© 2026 Niranjan Ravi. All Rights Reserved.</p>
+    </footer>
+<script src="index.js"charset="UTF-8"></script>
+</body>
+</html>
